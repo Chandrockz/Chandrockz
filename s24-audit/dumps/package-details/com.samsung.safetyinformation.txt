@@ -1,0 +1,227 @@
+Activity Resolver Table:
+  Non-Data Actions:
+      com.samsung.safetyinformation.SAFETY_INFORMATION:
+        138e1f0 com.samsung.safetyinformation/.SettingsSafetyInformationActivity filter 9af8369
+          Action: "com.samsung.safetyinformation.SAFETY_INFORMATION"
+          Category: "android.intent.category.DEFAULT"
+      com.samsung.safetyinformation.WARRANTY:
+        5fb21ee com.samsung.safetyinformation/.WarrantyLegal filter c58268f
+          Action: "com.samsung.safetyinformation.WARRANTY"
+          Category: "android.intent.category.DEFAULT"
+
+Domain verification status:
+
+Key Set Manager:
+  [com.samsung.safetyinformation]
+      Signing KeySets: 1
+
+Packages:
+  Package [com.samsung.safetyinformation] (3b64baa):
+    appId=10216
+    pkg=Package{f28339b com.samsung.safetyinformation}
+    codePath=/system/app/SafetyInformation
+    resourcePath=/system/app/SafetyInformation
+    legacyNativeLibraryDir=/system/app/SafetyInformation/lib
+    extractNativeLibs=false
+    primaryCpuAbi=null
+    secondaryCpuAbi=null
+    cpuAbiOverride=null
+    versionCode=306000100 minSdk=29 targetSdk=36
+    minExtensionVersions=[]
+    versionName=3.0.60.0
+    hiddenApiEnforcementPolicy=0
+    usesNonSdkApi=false
+    splits=[base]
+    apkSigningVersion=3
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    pageSizeCompat=0
+    scannedAsStoppedSystemApp=false
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    timeStamp=2022-01-01 05:30:00
+    lastUpdateTime=2025-06-06 22:16:27
+    installerPackageName=null
+    installerPackageUid=-1
+    initiatingPackageName=null
+    originatingPackageName=null
+    category=manifest: -1, override: -1, by user: -1
+    packageSource=0
+    appMetadataFilePath=null
+    appMetadataSource=0
+    signatures=PackageSignatures{8b96338 version:3, signatures:[b378e95c], past signatures:[]}
+    installPermissionsFixed=false
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    privatePkgFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    apexModuleName=null
+    componentsDeclared=3
+    requested permissions:
+      android.permission.INTERNET
+    install permissions:
+      android.permission.INTERNET: granted=true
+    User 0: ceDataInode=5742 deDataInode=2972 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+      installReason=0
+      dataDir=/data/user/0/com.samsung.safetyinformation
+      firstInstallTime=2025-06-06 22:16:27
+      uninstallReason=0
+      overlay paths:
+        /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk
+      legacy overlay paths:
+        /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk
+      gids=[3003]
+      runtime permissions:
+    User 10: ceDataInode=896667 deDataInode=856261 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+      installReason=0
+      dataDir=/data/user/10/com.samsung.safetyinformation
+      firstInstallTime=2025-11-20 19:39:18
+      uninstallReason=0
+      gids=[3003]
+      runtime permissions:
+    User 150: ceDataInode=25793 deDataInode=24375 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+      installReason=0
+      dataDir=/data/user/150/com.samsung.safetyinformation
+      firstInstallTime=2025-06-06 22:50:33
+      uninstallReason=0
+      gids=[3003]
+      runtime permissions:
+
+Queries:
+  system apps queryable: false
+  queries via forceQueryable:
+  forceQueryable:
+    com.samsung.safetyinformation
+  queries via package name:
+  queries via component:
+  queryable via interaction:
+    User 0:
+    User 10:
+    User 150:
+  queryable via uses-library:
+
+Dexopt state:
+  [com.samsung.safetyinformation]
+    path: /system/app/SafetyInformation/SafetyInformation.apk
+      arm64: [status=verify] [reason=vdex] [primary-abi]
+        [location is /system/app/SafetyInformation/oat/arm64/SafetyInformation.vdex]
+
+SPEG state:
+  Event #0: 27-10-2025 09:50:47.228 Success org.chromium.webapk.ae1869824f9fa76b3_v2 took 2336 ms
+
+Profile utilization state:
+  Current state:
+    Version: 2.1.1
+    Start reason: boot-no-update
+    Start time: not started
+    Finish time: not finished
+    PU_StatusWatcher:
+      Initial thermal status: 0
+      Thermal status: 0
+      Screen off: false
+      Low battery: true
+    PU_DexoptTrigger:
+      Dexopt concurrency: 4
+      Dexopting: false
+    PU_Storage:
+      Stored apps:
+        naukriApp.appModules.login 28
+        com.whatsapp 30
+        com.instagram.android 41
+        com.brave.browser 55
+        com.samsung.android.dialer 79
+        com.samsung.android.messaging 92
+        com.linkedin.android 96
+        com.sec.android.app.camera 97
+        com.traya.prod 109
+        com.android.chrome 122
+        com.openai.chatgpt 122
+        indwin.c3.shareapp 123
+        com.phonepe.app 124
+        com.google.android.gm 132
+        com.samsung.knox.securefolder 138
+        com.myairtelapp 146
+        com.spaid 152
+        in.indwealth 160
+        com.android.settings 162
+        com.samsung.android.calendar 164
+        com.x8bit.bitwarden 172
+        com.samsung.android.sidegesturepad 175
+        com.samsung.android.app.notes 183
+        com.sec.android.easyMover 183
+        com.rapido.passenger 184
+        com.android.vending 191
+        com.samsung.android.game.gamehome 196
+        com.google.android.googlequicksearchbox 198
+        com.google.android.apps.photos 199
+        com.okta.android.auth 199
+        com.samsung.android.app.contacts 203
+        com.samsung.android.app.goodcatch 205
+        com.samsung.android.bixby.agent 205
+        com.application.zomato 208
+        com.samsung.android.app.reminder 210
+        com.jio.myjio 217
+        ch.protonvpn.android 230
+        com.samsung.android.displayassistant 236
+        ch.protonmail.android 240
+        com.azure.authenticator 242
+        com.google.android.apps.bard 242
+        com.google.android.apps.tachyon 243
+        com.samsung.android.app.routineplus 243
+        ai.perplexity.app.android 244
+        com.anthropic.claude 244
+        com.act.mobile.apps 257
+        com.samsung.android.app.find 282
+        de.tutao.tutanota 282
+        me.proton.android.calendar 282
+    Stored PU state:
+      Service:
+        Version: 2.1.1
+        Start reason: boot-after-ota
+        Start time: Mon May 04 16:09:52 GMT+05:30 2026 ts=1777891192070
+        Finish time: Mon May 04 17:42:25 GMT+05:30 2026 ts=1777896745429
+        Took time 5553sec
+      Watcher:
+        Initial thermal status: 3
+        Thermal status: 0
+        Screen off: true
+        Low battery: false
+      Trigger:
+        Dexopt concurrency: 4
+        Dexopting: false
+        Hot apps list:
+          naukriApp.appModules.login, w=28, s=OPTIMIZED, optTimeMs=1777896075856, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=5004, filter=speed-profile]
+          com.whatsapp, w=30, s=OPTIMIZED, optTimeMs=1777896094511, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=23655, filter=speed-profile]
+          com.instagram.android, w=41, s=OPTIMIZED, optTimeMs=1777896100854, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=29927, filter=speed-profile]
+          com.brave.browser, w=55, s=OPTIMIZED, optTimeMs=1777896072694, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=373, filter=speed-profile], [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=1201, filter=speed-profile], [primaryDex=true, reason=vdex-dm, dex2oatTimeMs=0, filter=verify]
+          com.samsung.android.dialer, w=79, s=OPTIMIZED, optTimeMs=1777896072778, cancelCount=0, dexopt=SKIPPED, [primaryDex=true, reason=boot-after-ota, dex2oatTimeMs=0, filter=speed-profile]
+          com.samsung.android.messaging, w=92, s=OPTIMIZED, optTimeMs=1777896072846, cancelCount=0, dexopt=SKIPPED, [primaryDex=true, reason=boot-after-ota, dex2oatTimeMs=0, filter=speed-profile]
+          com.linkedin.android, w=96, s=OPTIMIZED, optTimeMs=1777896099406, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=26111, filter=speed-profile], [primaryDex=true, reason=vdex-dm, dex2oatTimeMs=0, filter=verify]
+          com.sec.android.app.camera, w=97, s=OPTIMIZED, optTimeMs=1777896076077, cancelCount=0, dexopt=SKIPPED, [primaryDex=true, reason=boot-after-ota, dex2oatTimeMs=0, filter=speed-profile]
+          com.traya.prod, w=109, s=OPTIMIZED, optTimeMs=1777896088876, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=12571, filter=speed-profile]
+          com.android.chrome, w=122, s=OPTIMIZED, optTimeMs=1777896555031, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=439, filter=speed-profile], [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=753, filter=speed-profile], [primaryDex=true, reason=vdex-dm, dex2oatTimeMs=0, filter=verify], [primaryDex=true, reason=vdex-dm, dex2oatTimeMs=0, filter=verify], [primaryDex=true, reason=vdex-dm, dex2oatTimeMs=0, filter=verify], [primaryDex=true, reason=vdex-dm, dex2oatTimeMs=0, filter=verify]
+          com.openai.chatgpt, w=122, s=OPTIMIZED, optTimeMs=1777896557485, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=3969, filter=speed-profile]
+          indwin.c3.shareapp, w=123, s=OPTIMIZED, optTimeMs=1777896600477, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=6705, filter=speed-profile], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify]
+          com.phonepe.app, w=124, s=OPTIMIZED, optTimeMs=1777896690053, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=13487, filter=speed-profile], [primaryDex=true, reason=vdex-dm, dex2oatTimeMs=0, filter=verify], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify]
+          com.google.android.gm, w=132, s=OPTIMIZED, optTimeMs=1777896686405, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=10583, filter=speed-profile]
+          com.samsung.knox.securefolder, w=138, s=OPTIMIZED, optTimeMs=1777896599819, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=2021, filter=speed-profile]
+          com.myairtelapp, w=146, s=OPTIMIZED, optTimeMs=1777896623881, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=4041, filter=speed-profile], [primaryDex=true, reason=vdex-dm, dex2oatTimeMs=0, filter=verify], [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=213, filter=speed-profile]
+          com.spaid, w=152, s=OPTIMIZED, optTimeMs=1777896622229, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=2133, filter=speed-profile]
+          in.indwealth, w=160, s=OPTIMIZED, optTimeMs=1777896743703, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=6664, filter=speed-profile]
+          com.android.settings, w=162, s=OPTIMIZED, optTimeMs=1777896623963, cancelCount=0, dexopt=SKIPPED, [primaryDex=true, reason=vdex, dex2oatTimeMs=0, filter=verify]
+          com.samsung.android.calendar, w=164, s=OPTIMIZED, optTimeMs=1777896689966, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=2770, filter=speed-profile]
+          com.x8bit.bitwarden, w=172, s=OPTIMIZED, optTimeMs=1777896725538, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=2019, filter=speed-profile]
+          com.samsung.android.sidegesturepad, w=175, s=OPTIMIZED, optTimeMs=1777896725607, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=772, filter=speed-profile]
+          com.samsung.android.app.notes, w=183, s=OPTIMIZED, optTimeMs=1777896745427, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=3579, filter=speed-profile]
+    Stored SCPM state:
+      packages-9a07:
+        [                                            ]
+      disable-2bb4:
+        [                                            ]
+
+Compiler stats:
+  [com.samsung.safetyinformation]
+    (No recorded stats)
+
+HeimdAllFS state:
+  [ Summary ]
+    # of packages: 1 / # of packages in DATA: 0 (0)
+    Compressed apks info - sum of orig size: 0 / sum of compr size : 0

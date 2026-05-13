@@ -1,0 +1,333 @@
+Receiver Resolver Table:
+  Non-Data Actions:
+      android.accounts.action.ACCOUNT_REMOVED:
+        4556428 com.google.android.safetycore/com.google.android.libraries.phenotype.client.stable.AccountRemovedBroadcastReceiver filter bd00541
+          Action: "android.accounts.action.ACCOUNT_REMOVED"
+      com.google.android.libraries.appdoctor.ACTION_TELE_DOCTOR_FIX:
+        cbec71a com.google.android.safetycore/com.google.android.libraries.appdoctor.AppDoctorReceiver filter 600e24b
+          Action: "com.google.android.libraries.appdoctor.ACTION_TELE_DOCTOR_FIX"
+      android.intent.action.BOOT_COMPLETED:
+        5b09ad4 com.google.android.safetycore/androidx.work.impl.background.systemalarm.RescheduleReceiver filter f56b47d
+          Action: "android.intent.action.BOOT_COMPLETED"
+      androidx.work.diagnostics.REQUEST_DIAGNOSTICS:
+        8971f72 com.google.android.safetycore/androidx.work.impl.diagnostics.DiagnosticsReceiver filter 8194fc3
+          Action: "androidx.work.diagnostics.REQUEST_DIAGNOSTICS"
+      com.google.android.gms.phenotype.UPDATE:
+        a723ae6 com.google.android.safetycore/com.google.android.libraries.phenotype.client.stable.PhenotypeUpdateBackgroundBroadcastReceiver filter 4795827
+          Action: "com.google.android.gms.phenotype.UPDATE"
+
+Service Resolver Table:
+  Schemes:
+      app:
+        672aca com.google.android.safetycore/com.google.android.gms.learning.examplestoreimpl.defaultimpl.DefaultExampleStoreService filter 5be2758
+          Action: "com.google.android.gms.learning.EXAMPLE_STORE_V2"
+          Scheme: "app"
+          mPriority=-100, mOrder=0, mHasStaticPartialTypes=false, mHasDynamicPartialTypes=false
+
+  Non-Data Actions:
+      com.google.android.apps.safetycore.classification.BIND:
+        9b3c0be com.google.android.safetycore/com.google.android.apps.safetycore.service.ClassificationApiService filter 737251f
+          Action: "com.google.android.apps.safetycore.classification.BIND"
+      com.google.android.apps.safetycore.signals.BIND:
+        4c4706c com.google.android.safetycore/com.google.android.apps.safetycore.signals.SignalStorageApiService filter 16cf635
+          Action: "com.google.android.apps.safetycore.signals.BIND"
+      com.google.android.gms.learning.training.START:
+        803c0b1 com.google.android.safetycore/com.google.android.gms.learning.internal.training.InAppTrainingService filter 8352996
+          Action: "com.google.android.gms.learning.training.START"
+      com.google.android.build.data.Properties:
+        1529917 com.google.android.safetycore/com.google.android.build.data.PropertiesServiceHolder filter 99a6104
+          Action: "com.google.android.build.data.Properties"
+      com.google.android.gms.learning.EXAMPLE_STORE:
+        672aca com.google.android.safetycore/com.google.android.gms.learning.examplestoreimpl.defaultimpl.DefaultExampleStoreService filter d32f43b
+          Action: "com.google.android.gms.learning.EXAMPLE_STORE"
+      com.google.android.libraries.phenotype.registration.PhenotypeMetadataHolderService:
+        ce69040 com.google.android.safetycore/com.google.android.libraries.phenotype.registration.PhenotypeMetadataHolderService filter f9f1b79
+          Action: "com.google.android.libraries.phenotype.registration.PhenotypeMetadataHolderService"
+
+Domain verification status:
+
+Permissions:
+  Permission [com.google.android.safetycore.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION] (6cfc702):
+    sourcePackage=com.google.android.safetycore
+    uid=10336 gids=[] type=0 prot=signature
+    perm=PermissionInfo{e25b63 com.google.android.safetycore.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION}
+    flags=0x0
+
+Registered ContentProviders:
+  com.google.android.safetycore/androidx.startup.InitializationProvider:
+    Provider{15f65f8 com.google.android.safetycore/androidx.startup.InitializationProvider}
+
+ContentProvider Authorities:
+  [com.google.android.safetycore.androidx-startup]:
+    Provider{15f65f8 com.google.android.safetycore/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{2a68813 com.google.android.safetycore}
+
+Key Set Manager:
+  [com.google.android.safetycore]
+      Signing KeySets: 65
+
+Packages:
+  Package [com.google.android.safetycore] (aec29e3):
+    appId=10336
+    pkg=Package{3e32fe0 com.google.android.safetycore}
+    codePath=/data/app/~~cWyPI6kr40wzveVI6Yq3xQ==/com.google.android.safetycore-RczX7A61df7bldBl7b4HJw==
+    resourcePath=/data/app/~~cWyPI6kr40wzveVI6Yq3xQ==/com.google.android.safetycore-RczX7A61df7bldBl7b4HJw==
+    legacyNativeLibraryDir=/data/app/~~cWyPI6kr40wzveVI6Yq3xQ==/com.google.android.safetycore-RczX7A61df7bldBl7b4HJw==/lib
+    extractNativeLibs=false
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=null
+    cpuAbiOverride=null
+    versionCode=17270 minSdk=32 targetSdk=35
+    minExtensionVersions=[]
+    versionName=1.0.895829843
+    hiddenApiEnforcementPolicy=2
+    usesNonSdkApi=false
+    splits=[base, config.arm64_v8a, config.bn, config.en, config.gu, config.hi, config.kn, config.mr, config.ta, config.te, config.xxhdpi]
+    apkSigningVersion=3
+    flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    pageSizeCompat=0
+    queriesPackages=[com.google.android.safetycore]
+    queriesIntents=[Intent { act=com.google.android.apps.safetycore.classification.BIND }, Intent { act=com.google.android.apps.safetycore.signals.BIND }]
+    scannedAsStoppedSystemApp=false
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    timeStamp=2026-04-18 23:52:27
+    lastUpdateTime=2026-04-18 23:52:37
+    installerPackageName=com.android.vending
+    installerPackageUid=1010279
+    initiatingPackageName=com.android.vending
+    originatingPackageName=null
+    updateOwnerPackageName=com.android.vending
+    category=manifest: -1, override: 7, by user: -1
+    packageSource=0
+    appMetadataFilePath=/data/app/~~cWyPI6kr40wzveVI6Yq3xQ==/com.google.android.safetycore-RczX7A61df7bldBl7b4HJw==/app.metadata
+    appMetadataSource=2
+    signatures=PackageSignatures{791d299 version:3, signatures:[2f04ddf3], past signatures:[]}
+    installPermissionsFixed=false
+    pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    privatePkgFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    apexModuleName=null
+    componentsDeclared=15
+    declared permissions:
+      com.google.android.safetycore.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: prot=signature
+    requested permissions:
+      com.google.android.providers.gsf.permission.READ_GSERVICES
+      android.permission.RECEIVE_BOOT_COMPLETED
+      android.permission.INTERNET
+      android.permission.ACCESS_NETWORK_STATE
+      android.permission.WAKE_LOCK
+    install permissions:
+      com.google.android.providers.gsf.permission.READ_GSERVICES: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.WAKE_LOCK: granted=true
+    User 0: ceDataInode=19402 deDataInode=19407 installed=true hidden=false suspended=false distractionFlags=0 stopped=true notLaunched=true enabled=0 instant=false virtual=false quarantined=false
+      installReason=4
+      dataDir=/data/user/0/com.google.android.safetycore
+      firstInstallTime=2025-06-06 22:34:43
+      uninstallReason=0
+      overlay paths:
+        /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk
+      legacy overlay paths:
+        /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk
+      lastDisabledCaller: com.android.vending
+      gids=[3003]
+      runtime permissions:
+    User 10: ceDataInode=1320726 deDataInode=1319547 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+      installReason=4
+      dataDir=/data/user/10/com.google.android.safetycore
+      firstInstallTime=2026-01-21 08:19:48
+      uninstallReason=0
+      lastDisabledCaller: com.android.vending
+      gids=[3003]
+      runtime permissions:
+      enabledComponents:
+        androidx.work.impl.background.systemalarm.RescheduleReceiver
+        androidx.work.impl.background.systemjob.SystemJobService
+    User 150: ceDataInode=201788 deDataInode=202913 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+      installReason=4
+      dataDir=/data/user/150/com.google.android.safetycore
+      firstInstallTime=2025-06-19 15:04:40
+      uninstallReason=0
+      lastDisabledCaller: com.android.vending
+      gids=[3003]
+      runtime permissions:
+      enabledComponents:
+        androidx.work.impl.background.systemalarm.RescheduleReceiver
+        androidx.work.impl.background.systemjob.SystemJobService
+
+Queries:
+  system apps queryable: false
+  queries via forceQueryable:
+  queries via package name:
+    com.google.android.apps.messaging:
+      com.google.android.safetycore
+    [com.google.android.gms,com.google.android.gsf]:
+      com.google.android.safetycore
+  queries via component:
+    com.google.android.apps.messaging:
+      com.google.android.safetycore
+    [com.google.android.gms,com.google.android.gsf]:
+      com.google.android.safetycore
+  queryable via interaction:
+    User 0:
+    User 10:
+      [com.samsung.android.motionphoto.app,com.samsung.android.fmm,com.sec.android.app.parser,com.samsung.android.mdecservice,com.samsung.android.ese,com.sec.android.app.SecSetupWizard,com.samsung.android.da.daagent,com.samsung.android.provider.filterprovider,com.samsung.android.providers.factory,com.samsung.sec.android.teegris.tui_service,com.samsung.android.globalpostprocmgr,com.samsung.android.svcagent,com.sec.android.CcInfo,com.samsung.android.knox.attestation,com.samsung.android.brightnessbackupservice,com.samsung.euicc,com.samsung.slsi.telephony.silentlogging,com.samsung.android.app.omcagent,com.android.localtransport,com.samsung.android.vtcamerasettings,com.samsung.android.wifi.intelligence,com.samsung.android.smartswitchassistant,com.sec.bcservice,com.sec.android.sdhms,com.android.location.fused,com.samsung.android.dqagent,com.sec.nrsaentitlement,com.samsung.android.camerasdkservice,com.sec.factory.camera,com.sec.android.diagmonagent,com.samsung.android.emergency,com.samsung.android.sead,com.samsung.android.app.esimkeystring,com.sec.android.app.desktoplauncher,com.android.inputdevices,com.samsung.android.forest,com.samsung.android.knox.zt.framework,com.sec.cpagent,com.android.dynsystem,com.sec.facatfunction,com.samsung.aasaservice,com.sem.factoryapp,com.sec.usbsettings,com.sec.android.app.hwmoduletest,com.skms.android.agent,com.sec.automation,com.samsung.android.aircommandmanager,com.samsung.android.smartface,com.sec.imsservice,com.android.server.telecom,com.samsung.android.wifi.ai,com.android.providers.settings,com.sec.epdg,com.samsung.android.themecenter,com.samsung.android.knox.pushmanager,com.sec.android.emergencylauncher,com.sec.android.app.factorykeystring,com.sec.android.app.RilPhoneNumberService,com.samsung.android.lool,com.android.keychain,com.samsung.android.knox.mpos,com.samsung.android.biometrics.app.setting,com.sec.tasmanager,com.samsung.android.hdmapp,com.android.settings,com.samsung.android.qmdservice,com.samsung.sait.sohservice,com.samsung.gpuwatchapp,com.sec.android.app.servicemodeapp,android,com.samsung.accessibility,com.sec.imslogger,com.samsung.android.app.dressroom,com.samsung.SMT,com.sec.android.app.personalization,com.sec.android.soagent,com.wssyncmldm,com.samsung.android.simagent,com.sec.android.app.wlantest,com.sec.modem.settings,com.samsung.android.stickercenter,com.sec.android.smartfpsadjuster,com.samsung.android.bbc.bbcagent,com.sec.mhs.smarttethering,com.sec.sve,com.samsung.android.photoremasterservice,com.samsung.android.vexfwk.service,com.samsung.android.cameraxservice,com.samsung.android.bixby.wakeup,com.samsung.oda.service,com.sec.app.RilErrorNotifier,com.sec.android.app.quicktool,com.sec.android.iaft]:
+        com.google.android.safetycore
+    User 150:
+  queryable via uses-library:
+
+Dexopt state:
+  [com.google.android.safetycore]
+    path: /data/app/~~cWyPI6kr40wzveVI6Yq3xQ==/com.google.android.safetycore-RczX7A61df7bldBl7b4HJw==/base.apk
+      arm64: [status=verify] [reason=vdex] [primary-abi]
+        [location is /data/app/~~cWyPI6kr40wzveVI6Yq3xQ==/com.google.android.safetycore-RczX7A61df7bldBl7b4HJw==/oat/arm64/base.vdex]
+
+SPEG state:
+  Event #0: 27-10-2025 09:50:47.228 Success org.chromium.webapk.ae1869824f9fa76b3_v2 took 2336 ms
+
+Profile utilization state:
+  Current state:
+    Version: 2.1.1
+    Start reason: boot-no-update
+    Start time: not started
+    Finish time: not finished
+    PU_StatusWatcher:
+      Initial thermal status: 0
+      Thermal status: 0
+      Screen off: false
+      Low battery: true
+    PU_DexoptTrigger:
+      Dexopt concurrency: 4
+      Dexopting: false
+    PU_Storage:
+      Stored apps:
+        naukriApp.appModules.login 28
+        com.whatsapp 30
+        com.instagram.android 41
+        com.brave.browser 55
+        com.samsung.android.dialer 79
+        com.samsung.android.messaging 92
+        com.linkedin.android 96
+        com.sec.android.app.camera 97
+        com.traya.prod 109
+        com.android.chrome 122
+        com.openai.chatgpt 122
+        indwin.c3.shareapp 123
+        com.phonepe.app 124
+        com.google.android.gm 132
+        com.samsung.knox.securefolder 138
+        com.myairtelapp 146
+        com.spaid 152
+        in.indwealth 160
+        com.android.settings 162
+        com.samsung.android.calendar 164
+        com.x8bit.bitwarden 172
+        com.samsung.android.sidegesturepad 175
+        com.samsung.android.app.notes 183
+        com.sec.android.easyMover 183
+        com.rapido.passenger 184
+        com.android.vending 191
+        com.samsung.android.game.gamehome 196
+        com.google.android.googlequicksearchbox 198
+        com.google.android.apps.photos 199
+        com.okta.android.auth 199
+        com.samsung.android.app.contacts 203
+        com.samsung.android.app.goodcatch 205
+        com.samsung.android.bixby.agent 205
+        com.application.zomato 208
+        com.samsung.android.app.reminder 210
+        com.jio.myjio 217
+        ch.protonvpn.android 230
+        com.samsung.android.displayassistant 236
+        ch.protonmail.android 240
+        com.azure.authenticator 242
+        com.google.android.apps.bard 242
+        com.google.android.apps.tachyon 243
+        com.samsung.android.app.routineplus 243
+        ai.perplexity.app.android 244
+        com.anthropic.claude 244
+        com.act.mobile.apps 257
+        com.samsung.android.app.find 282
+        de.tutao.tutanota 282
+        me.proton.android.calendar 282
+    Stored PU state:
+      Service:
+        Version: 2.1.1
+        Start reason: boot-after-ota
+        Start time: Mon May 04 16:09:52 GMT+05:30 2026 ts=1777891192070
+        Finish time: Mon May 04 17:42:25 GMT+05:30 2026 ts=1777896745429
+        Took time 5553sec
+      Watcher:
+        Initial thermal status: 3
+        Thermal status: 0
+        Screen off: true
+        Low battery: false
+      Trigger:
+        Dexopt concurrency: 4
+        Dexopting: false
+        Hot apps list:
+          naukriApp.appModules.login, w=28, s=OPTIMIZED, optTimeMs=1777896075856, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=5004, filter=speed-profile]
+          com.whatsapp, w=30, s=OPTIMIZED, optTimeMs=1777896094511, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=23655, filter=speed-profile]
+          com.instagram.android, w=41, s=OPTIMIZED, optTimeMs=1777896100854, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=29927, filter=speed-profile]
+          com.brave.browser, w=55, s=OPTIMIZED, optTimeMs=1777896072694, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=373, filter=speed-profile], [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=1201, filter=speed-profile], [primaryDex=true, reason=vdex-dm, dex2oatTimeMs=0, filter=verify]
+          com.samsung.android.dialer, w=79, s=OPTIMIZED, optTimeMs=1777896072778, cancelCount=0, dexopt=SKIPPED, [primaryDex=true, reason=boot-after-ota, dex2oatTimeMs=0, filter=speed-profile]
+          com.samsung.android.messaging, w=92, s=OPTIMIZED, optTimeMs=1777896072846, cancelCount=0, dexopt=SKIPPED, [primaryDex=true, reason=boot-after-ota, dex2oatTimeMs=0, filter=speed-profile]
+          com.linkedin.android, w=96, s=OPTIMIZED, optTimeMs=1777896099406, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=26111, filter=speed-profile], [primaryDex=true, reason=vdex-dm, dex2oatTimeMs=0, filter=verify]
+          com.sec.android.app.camera, w=97, s=OPTIMIZED, optTimeMs=1777896076077, cancelCount=0, dexopt=SKIPPED, [primaryDex=true, reason=boot-after-ota, dex2oatTimeMs=0, filter=speed-profile]
+          com.traya.prod, w=109, s=OPTIMIZED, optTimeMs=1777896088876, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=12571, filter=speed-profile]
+          com.android.chrome, w=122, s=OPTIMIZED, optTimeMs=1777896555031, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=439, filter=speed-profile], [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=753, filter=speed-profile], [primaryDex=true, reason=vdex-dm, dex2oatTimeMs=0, filter=verify], [primaryDex=true, reason=vdex-dm, dex2oatTimeMs=0, filter=verify], [primaryDex=true, reason=vdex-dm, dex2oatTimeMs=0, filter=verify], [primaryDex=true, reason=vdex-dm, dex2oatTimeMs=0, filter=verify]
+          com.openai.chatgpt, w=122, s=OPTIMIZED, optTimeMs=1777896557485, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=3969, filter=speed-profile]
+          indwin.c3.shareapp, w=123, s=OPTIMIZED, optTimeMs=1777896600477, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=6705, filter=speed-profile], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify]
+          com.phonepe.app, w=124, s=OPTIMIZED, optTimeMs=1777896690053, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=13487, filter=speed-profile], [primaryDex=true, reason=vdex-dm, dex2oatTimeMs=0, filter=verify], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify]
+          com.google.android.gm, w=132, s=OPTIMIZED, optTimeMs=1777896686405, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=10583, filter=speed-profile]
+          com.samsung.knox.securefolder, w=138, s=OPTIMIZED, optTimeMs=1777896599819, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=2021, filter=speed-profile]
+          com.myairtelapp, w=146, s=OPTIMIZED, optTimeMs=1777896623881, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=4041, filter=speed-profile], [primaryDex=true, reason=vdex-dm, dex2oatTimeMs=0, filter=verify], [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=213, filter=speed-profile]
+          com.spaid, w=152, s=OPTIMIZED, optTimeMs=1777896622229, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=2133, filter=speed-profile]
+          in.indwealth, w=160, s=OPTIMIZED, optTimeMs=1777896743703, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=6664, filter=speed-profile]
+          com.android.settings, w=162, s=OPTIMIZED, optTimeMs=1777896623963, cancelCount=0, dexopt=SKIPPED, [primaryDex=true, reason=vdex, dex2oatTimeMs=0, filter=verify]
+          com.samsung.android.calendar, w=164, s=OPTIMIZED, optTimeMs=1777896689966, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=2770, filter=speed-profile]
+          com.x8bit.bitwarden, w=172, s=OPTIMIZED, optTimeMs=1777896725538, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=2019, filter=speed-profile]
+          com.samsung.android.sidegesturepad, w=175, s=OPTIMIZED, optTimeMs=1777896725607, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=772, filter=speed-profile]
+          com.samsung.android.app.notes, w=183, s=OPTIMIZED, optTimeMs=1777896745427, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=3579, filter=speed-profile]
+    Stored SCPM state:
+      packages-9a07:
+        [                                            ]
+      disable-2bb4:
+        [                                            ]
+
+Compiler stats:
+  [com.google.android.safetycore]
+    (No recorded stats)
+
+HeimdAllFS state:
+  [com.google.android.safetycore]
+    path: /data/app/~~cWyPI6kr40wzveVI6Yq3xQ==/com.google.android.safetycore-RczX7A61df7bldBl7b4HJw==/base.apk
+    Compressed? True
+    Size info: 1276, 798
+    path: /data/app/~~cWyPI6kr40wzveVI6Yq3xQ==/com.google.android.safetycore-RczX7A61df7bldBl7b4HJw==/split_config.arm64_v8a.apk
+    Compressed? True
+    Size info: 2777, 1719
+    path: /data/app/~~cWyPI6kr40wzveVI6Yq3xQ==/com.google.android.safetycore-RczX7A61df7bldBl7b4HJw==/split_config.bn.apk
+    Compressed? False
+    path: /data/app/~~cWyPI6kr40wzveVI6Yq3xQ==/com.google.android.safetycore-RczX7A61df7bldBl7b4HJw==/split_config.en.apk
+    Compressed? False
+    path: /data/app/~~cWyPI6kr40wzveVI6Yq3xQ==/com.google.android.safetycore-RczX7A61df7bldBl7b4HJw==/split_config.gu.apk
+    Compressed? False
+    path: /data/app/~~cWyPI6kr40wzveVI6Yq3xQ==/com.google.android.safetycore-RczX7A61df7bldBl7b4HJw==/split_config.hi.apk
+    Compressed? False
+    path: /data/app/~~cWyPI6kr40wzveVI6Yq3xQ==/com.google.android.safetycore-RczX7A61df7bldBl7b4HJw==/split_config.kn.apk
+    Compressed? False
+    path: /data/app/~~cWyPI6kr40wzveVI6Yq3xQ==/com.google.android.safetycore-RczX7A61df7bldBl7b4HJw==/split_config.mr.apk
+    Compressed? False
+    path: /data/app/~~cWyPI6kr40wzveVI6Yq3xQ==/com.google.android.safetycore-RczX7A61df7bldBl7b4HJw==/split_config.ta.apk
+    Compressed? False
+    path: /data/app/~~cWyPI6kr40wzveVI6Yq3xQ==/com.google.android.safetycore-RczX7A61df7bldBl7b4HJw==/split_config.te.apk
+    Compressed? False
+    path: /data/app/~~cWyPI6kr40wzveVI6Yq3xQ==/com.google.android.safetycore-RczX7A61df7bldBl7b4HJw==/split_config.xxhdpi.apk
+    Compressed? False
+  [ Summary ]
+    # of packages: 1 / # of packages in DATA: 1 (11)
+    Compressed apks info - sum of orig size: 4106 / sum of compr size : 2570

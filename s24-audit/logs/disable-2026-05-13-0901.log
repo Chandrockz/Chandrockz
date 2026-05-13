@@ -1,0 +1,8 @@
+[+] Disabling com.sec.android.emergencylauncher
+Package com.sec.android.emergencylauncher new state: disabled-user
+[+] Disabling com.samsung.safetyinformation
+Package com.samsung.safetyinformation new state: disabled-user
+[+] Disabling com.samsung.android.emergency
+Package com.samsung.android.emergency new state: disabled-user
+[+] Disabling com.sec.android.app.safetyassurance
+Package com.sec.android.app.safetyassurance new state: disabled-user

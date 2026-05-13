@@ -1,0 +1,6 @@
+package:com.google.android.safetycore
+package:com.sec.android.emergencylauncher
+package:com.samsung.safetyinformation
+package:com.google.android.safetycenter.resources
+package:com.samsung.android.emergency
+package:com.sec.android.app.safetyassurance

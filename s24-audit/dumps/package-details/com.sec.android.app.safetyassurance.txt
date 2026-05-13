@@ -1,0 +1,663 @@
+Activity Resolver Table:
+  Non-Data Actions:
+      android.intent.action.MAIN:
+        55a402e com.sec.android.app.safetyassurance/.settings.EmergencySharingActivity filter 88f87cf
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+        fc58de1 com.sec.android.app.safetyassurance/.settings.SafetyAssuranceMessageLogs filter 55e2706
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.DEFAULT"
+        d9ea1c7 com.sec.android.app.safetyassurance/.emergencyreporthelper.EmergencyReportRemovedAlarmActivity filter 8bfb3f4
+          Action: "android.intent.action.MAIN"
+      com.android.settings.TIPS_APPLICATION_RESULT:
+        55a402e com.sec.android.app.safetyassurance/.settings.EmergencySharingActivity filter d26d1eb
+          Action: "com.android.settings.TIPS_APPLICATION_RESULT"
+      android.service.quicksettings.action.QS_TILE_PREFERENCES:
+        55a402e com.sec.android.app.safetyassurance/.settings.EmergencySharingActivity filter 43f2b48
+          Action: "android.service.quicksettings.action.QS_TILE_PREFERENCES"
+      com.sec.android.app.safetyassurance.action.OPEN_EMERGENCY_SHARING:
+        55a402e com.sec.android.app.safetyassurance/.settings.EmergencySharingActivity filter 998155c
+          Action: "com.sec.android.app.safetyassurance.action.OPEN_EMERGENCY_SHARING"
+          Category: "android.intent.category.DEFAULT"
+      com.android.settings.OPERATOR_APPLICATION_SETTING:
+        55a402e com.sec.android.app.safetyassurance/.settings.EmergencySharingActivity filter d6b5065
+          Action: "com.android.settings.OPERATOR_APPLICATION_SETTING"
+      com.sec.android.app.safetyassurance.action.launchFromTile:
+        55a402e com.sec.android.app.safetyassurance/.settings.EmergencySharingActivity filter c4e313a
+          Action: "com.sec.android.app.safetyassurance.action.launchFromTile"
+
+Receiver Resolver Table:
+  Full MIME Types:
+      emergencymessage/granted/URI:
+        52c271d com.sec.android.app.safetyassurance/.core.SafetyAssuranceGrantedReceiver filter 525ad92
+          Action: "com.sec.android.app.safetyassurance.action.SAFETY_MESSAGE_TRIGGER_WITH_MEDIA_GRANTED"
+          StaticType: "emergencymessage/granted/URI"
+
+  Base MIME Types:
+      emergencymessage:
+        52c271d com.sec.android.app.safetyassurance/.core.SafetyAssuranceGrantedReceiver filter 525ad92
+          Action: "com.sec.android.app.safetyassurance.action.SAFETY_MESSAGE_TRIGGER_WITH_MEDIA_GRANTED"
+          StaticType: "emergencymessage/granted/URI"
+
+  Non-Data Actions:
+      android.intent.KOR_GO_POLICE_REPORT:
+        60171bc com.sec.android.app.safetyassurance/.emergencyreporthelper.EmergencyReportPoliceReceiver filter 2ace545
+          Action: "android.intent.KOR_GO_POLICE_REPORT"
+      com.samsung.mms.INSERTED_MESSAGE:
+        651eda8 com.sec.android.app.safetyassurance/.emergencyreporthelper.EmergencyReportStartMonitorReceiver filter 8bda066
+          Action: "com.samsung.mms.INSERTED_MESSAGE"
+      com.samsung.android.intent.action.REQUEST_BACKUP_SAFTY_SETTING:
+        6691819 com.sec.android.app.safetyassurance/.core.SafetyAssuranceReceiver filter fad8ab7
+          Action: "com.samsung.android.intent.action.REQUEST_BACKUP_SAFTY_SETTING"
+      androidx.profileinstaller.action.SAVE_PROFILE:
+        4808fa7 com.sec.android.app.safetyassurance/androidx.profileinstaller.ProfileInstallReceiver filter 3f35cf2
+          Action: "androidx.profileinstaller.action.SAVE_PROFILE"
+      com.sec.android.app.safetyassurance.action.SAFETY_MESSAGE_TRIGGER:
+        6691819 com.sec.android.app.safetyassurance/.core.SafetyAssuranceReceiver filter c6d10de
+          Action: "com.sec.android.app.safetyassurance.action.SAFETY_MESSAGE_TRIGGER"
+      com.samsung.android.intent.action.REQUEST_RESTORE_SAFTY_SETTING:
+        6691819 com.sec.android.app.safetyassurance/.core.SafetyAssuranceReceiver filter db20224
+          Action: "com.samsung.android.intent.action.REQUEST_RESTORE_SAFTY_SETTING"
+      com.samsung.android.intent.action.SAFETY_SHOW_SETTING:
+        6691819 com.sec.android.app.safetyassurance/.core.SafetyAssuranceReceiver filter a845db6
+          Action: "com.samsung.android.intent.action.SAFETY_SHOW_SETTING"
+      com.sec.android.app.safetyassurance.action.LOCATION_TRIGGER_ALARM:
+        cd99363 com.sec.android.app.safetyassurance/.core.SafetyAlarmReceiver filter 51e1b60
+          Action: "com.sec.android.app.safetyassurance.action.LOCATION_TRIGGER_ALARM"
+          Action: "com.sec.android.app.safetyassurance.action.CANCEL_SHARE_LOCATION"
+      com.samsung.android.intent.action.QUIT_EMERGENCY_SITUATION:
+        6691819 com.sec.android.app.safetyassurance/.core.SafetyAssuranceReceiver filter 1398d8c
+          Action: "com.samsung.android.intent.action.QUIT_EMERGENCY_SITUATION"
+      android.intent.action.LOCKED_BOOT_COMPLETED:
+        6691819 com.sec.android.app.safetyassurance/.core.SafetyAssuranceReceiver filter 4ea1cd5
+          Action: "android.intent.action.LOCKED_BOOT_COMPLETED"
+      android.intent.KOR_GO_FIRE_REPORT:
+        9d6d49a com.sec.android.app.safetyassurance/.emergencyreporthelper.EmergencyReportFireReceiver filter e5ba1cb
+          Action: "android.intent.KOR_GO_FIRE_REPORT"
+      com.sec.android.app.safetyassurance.PACKAGE_ADDED:
+        31f1c90 com.sec.android.app.safetyassurance/.emergencyreporthelper.SafetyAssuranceBootReceiver filter 5ed6d8e
+          Action: "com.sec.android.app.safetyassurance.PACKAGE_ADDED"
+      com.sec.android.app.safetyassurance.MMS_SENT:
+        6691819 com.sec.android.app.safetyassurance/.core.SafetyAssuranceReceiver filter 13cb151
+          Action: "com.sec.android.app.safetyassurance.MMS_SENT"
+      com.sec.android.app.safetyassurance.action.SEND_SOS:
+        6691819 com.sec.android.app.safetyassurance/.core.SafetyAssuranceReceiver filter f4802bf
+          Action: "com.sec.android.app.safetyassurance.action.SEND_SOS"
+      com.sec.android.app.safetyassurance.SENT_MESSAGE:
+        6691819 com.sec.android.app.safetyassurance/.core.SafetyAssuranceReceiver filter 6040bdb
+          Action: "com.sec.android.app.safetyassurance.SENT_MESSAGE"
+      com.samsung.intent.action.LAZY_BOOT_COMPLETE:
+        31f1c90 com.sec.android.app.safetyassurance/.emergencyreporthelper.SafetyAssuranceBootReceiver filter 6533989
+          Action: "com.samsung.intent.action.LAZY_BOOT_COMPLETE"
+      com.sec.android.app.safetyassurance.action.CANCEL_SHARE_LOCATION:
+        cd99363 com.sec.android.app.safetyassurance/.core.SafetyAlarmReceiver filter 51e1b60
+          Action: "com.sec.android.app.safetyassurance.action.LOCATION_TRIGGER_ALARM"
+          Action: "com.sec.android.app.safetyassurance.action.CANCEL_SHARE_LOCATION"
+      androidx.profileinstaller.action.INSTALL_PROFILE:
+        4808fa7 com.sec.android.app.safetyassurance/androidx.profileinstaller.ProfileInstallReceiver filter 8ac3c54
+          Action: "androidx.profileinstaller.action.INSTALL_PROFILE"
+      androidx.profileinstaller.action.SKIP_FILE:
+        4808fa7 com.sec.android.app.safetyassurance/androidx.profileinstaller.ProfileInstallReceiver filter 8af77fd
+          Action: "androidx.profileinstaller.action.SKIP_FILE"
+      androidx.profileinstaller.action.BENCHMARK_OPERATION:
+        4808fa7 com.sec.android.app.safetyassurance/androidx.profileinstaller.ProfileInstallReceiver filter a1c7f43
+          Action: "androidx.profileinstaller.action.BENCHMARK_OPERATION"
+      com.sec.android.app.safetyassurance.action.MIGRATION_NOTI_CLICK_BROADCAST:
+        6691819 com.sec.android.app.safetyassurance/.core.SafetyAssuranceReceiver filter d4a118d
+          Action: "com.sec.android.app.safetyassurance.action.MIGRATION_NOTI_CLICK_BROADCAST"
+      com.sec.android.app.safetyassurance.PACKAGE_REMOVED:
+        31f1c90 com.sec.android.app.safetyassurance/.emergencyreporthelper.SafetyAssuranceBootReceiver filter 74d19af
+          Action: "com.sec.android.app.safetyassurance.PACKAGE_REMOVED"
+      com.sec.android.app.safetyassurance.SMS_SENT:
+        6691819 com.sec.android.app.safetyassurance/.core.SafetyAssuranceReceiver filter 1b7f678
+          Action: "com.sec.android.app.safetyassurance.SMS_SENT"
+      android.settings.INSERT_SEARCHDB_EXTRA_APPS:
+        9f09f42 com.sec.android.app.safetyassurance/.core.SafetyAssuranceSettingSearch filter b061b53
+          Action: "android.settings.INSERT_SEARCHDB_EXTRA_APPS"
+      android.intent.action.NEW_OUTGOING_CALL:
+        651eda8 com.sec.android.app.safetyassurance/.emergencyreporthelper.EmergencyReportStartMonitorReceiver filter f3b90c1
+          Action: "android.intent.action.NEW_OUTGOING_CALL"
+          Category: "android.intent.category.DEFAULT"
+      com.samsung.android.intent.action.QUIT_EMERGENCY_SITUATION_FORCESTOP:
+        6691819 com.sec.android.app.safetyassurance/.core.SafetyAssuranceReceiver filter e355cea
+          Action: "com.samsung.android.intent.action.QUIT_EMERGENCY_SITUATION_FORCESTOP"
+
+  MIME Typed Actions:
+      com.sec.android.app.safetyassurance.action.SAFETY_MESSAGE_TRIGGER_WITH_MEDIA_GRANTED:
+        52c271d com.sec.android.app.safetyassurance/.core.SafetyAssuranceGrantedReceiver filter 525ad92
+          Action: "com.sec.android.app.safetyassurance.action.SAFETY_MESSAGE_TRIGGER_WITH_MEDIA_GRANTED"
+          StaticType: "emergencymessage/granted/URI"
+
+Service Resolver Table:
+  Non-Data Actions:
+      com.sec.android.app.safetyassurance.action.STATE_ACTIVE:
+        6335a6d com.sec.android.app.safetyassurance/.core.EmergencySharingTileService filter 6f422f0 permission android.permission.BIND_QUICK_SETTINGS_TILE
+          Action: "com.sec.android.app.safetyassurance.action.STATE_ACTIVE"
+      com.sec.android.app.safetyassurance:
+        6335a6d com.sec.android.app.safetyassurance/.core.EmergencySharingTileService filter 64bbf33 permission android.permission.BIND_QUICK_SETTINGS_TILE
+          Action: "com.sec.android.app.safetyassurance"
+      android.service.quicksettings.action.QS_TILE:
+        6335a6d com.sec.android.app.safetyassurance/.core.EmergencySharingTileService filter 6b8e6a2 permission android.permission.BIND_QUICK_SETTINGS_TILE
+          Action: "android.service.quicksettings.action.QS_TILE"
+      com.samsung.intent.action.SAFETY_SERVICE_ALARM:
+        462c1ec com.sec.android.app.safetyassurance/.core.SafetyAssuranceService filter 85d984a
+          Action: "com.samsung.intent.action.SAFETY_SERVICE_ALARM"
+      com.samsung.intent.action.SAFETY_SERVICE_START:
+        462c1ec com.sec.android.app.safetyassurance/.core.SafetyAssuranceService filter daaa9b5
+          Action: "com.samsung.intent.action.SAFETY_SERVICE_START"
+      com.samsung.intent.action.SAFETY_SERVICE_FORCESTOP:
+        462c1ec com.sec.android.app.safetyassurance/.core.SafetyAssuranceService filter 9292c31
+          Action: "com.samsung.intent.action.SAFETY_SERVICE_FORCESTOP"
+      com.sec.android.app.safetyassurance.action.STATE_INACTIVE:
+        6335a6d com.sec.android.app.safetyassurance/.core.EmergencySharingTileService filter e383069 permission android.permission.BIND_QUICK_SETTINGS_TILE
+          Action: "com.sec.android.app.safetyassurance.action.STATE_INACTIVE"
+      com.samsung.intent.action.SAFETY_SERVICE_RESENDMSG:
+        462c1ec com.sec.android.app.safetyassurance/.core.SafetyAssuranceService filter 356b097
+          Action: "com.samsung.intent.action.SAFETY_SERVICE_RESENDMSG"
+      com.samsung.intent.action.SAFETY_SERVICE_SHOW_STOPDIALOG:
+        462c1ec com.sec.android.app.safetyassurance/.core.SafetyAssuranceService filter 2b010d8
+          Action: "com.samsung.intent.action.SAFETY_SERVICE_SHOW_STOPDIALOG"
+      com.samsung.android.sdk.bixby.APP_SERVICE:
+        a791b8f com.sec.android.app.safetyassurance/com.samsung.android.sdk.bixby.BixbyAppService filter b907e1c permission com.samsung.android.bixby.agent.permission.APP_SERVICE
+          Action: "com.samsung.android.sdk.bixby.APP_SERVICE"
+      com.samsung.intent.action.SAFETY_SERVICE_UPDATE_STATUS:
+        462c1ec com.sec.android.app.safetyassurance/.core.SafetyAssuranceService filter 1816284
+          Action: "com.samsung.intent.action.SAFETY_SERVICE_UPDATE_STATUS"
+      com.sec.android.app.safetyassurance.action.TILE_STATE_CHANGE:
+        6335a6d com.sec.android.app.safetyassurance/.core.EmergencySharingTileService filter 6e2caee permission android.permission.BIND_QUICK_SETTINGS_TILE
+          Action: "com.sec.android.app.safetyassurance.action.TILE_STATE_CHANGE"
+      com.samsung.intent.action.SAFETY_SERVICE_B_ALARM:
+        462c1ec com.sec.android.app.safetyassurance/.core.SafetyAssuranceService filter 77c93bb
+          Action: "com.samsung.intent.action.SAFETY_SERVICE_B_ALARM"
+      com.samsung.intent.action.SAFETY_SERVICE_SENDMSG_COMPLETE:
+        462c1ec com.sec.android.app.safetyassurance/.core.SafetyAssuranceService filter e4ef16
+          Action: "com.samsung.intent.action.SAFETY_SERVICE_SENDMSG_COMPLETE"
+
+Provider Resolver Table:
+  Non-Data Actions:
+      com.samsung.android.sdk.command.COMMAND_PROVIDER:
+        e56563e com.sec.android.app.safetyassurance/com.samsung.android.sdk.command.provider.CommandProvider filter afdcc9f
+          Action: "com.samsung.android.sdk.command.COMMAND_PROVIDER"
+      com.samsung.android.settings.DYNAMIC_MENU_PROVIDER:
+        dbac9c0 com.sec.android.app.safetyassurance/.settings.SafetyAssuranceSettingProvider filter c8096f9
+          Action: "com.samsung.android.settings.DYNAMIC_MENU_PROVIDER"
+
+Domain verification status:
+
+Permissions:
+  Permission [com.sec.android.app.safetyassurance.permission.PRIVATE_GRANTED] (851c698):
+    sourcePackage=com.sec.android.app.safetyassurance
+    uid=10141 gids=[] type=0 prot=signature|privileged
+    perm=PermissionInfo{3522af7 com.sec.android.app.safetyassurance.permission.PRIVATE_GRANTED}
+    flags=0x0
+
+Permissions:
+  Permission [com.sec.android.app.safetyassurance.permission.PRIVATE] (6e40ef1):
+    sourcePackage=com.sec.android.app.safetyassurance
+    uid=10141 gids=[] type=0 prot=signature|privileged
+    perm=PermissionInfo{9b356e9 com.sec.android.app.safetyassurance.permission.PRIVATE}
+    flags=0x0
+
+Permissions:
+  Permission [com.sec.android.app.safetyassurance.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION] (b0dfad6):
+    sourcePackage=com.sec.android.app.safetyassurance
+    uid=10141 gids=[] type=0 prot=signature
+    perm=PermissionInfo{b5b0d4d com.sec.android.app.safetyassurance.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION}
+    flags=0x0
+
+Permissions:
+  Permission [com.sec.android.app.safetyassurance.permission.READ_SOS_PREF] (ee53157):
+    sourcePackage=com.sec.android.app.safetyassurance
+    uid=10141 gids=[] type=0 prot=normal
+    perm=PermissionInfo{19e246f com.sec.android.app.safetyassurance.permission.READ_SOS_PREF}
+    flags=0x0
+
+Registered ContentProviders:
+  com.sec.android.app.safetyassurance/com.samsung.android.sdk.command.provider.CommandProvider:
+    Provider{e56563e com.sec.android.app.safetyassurance/com.samsung.android.sdk.command.provider.CommandProvider}
+  com.sec.android.app.safetyassurance/.core.SafetyAssuranceFileProvider:
+    Provider{c9df250 com.sec.android.app.safetyassurance/.core.SafetyAssuranceFileProvider}
+  com.sec.android.app.safetyassurance/androidx.startup.InitializationProvider:
+    Provider{cd2b25a com.sec.android.app.safetyassurance/androidx.startup.InitializationProvider}
+  com.sec.android.app.safetyassurance/.settings.SafetyAssuranceSettingProvider:
+    Provider{dbac9c0 com.sec.android.app.safetyassurance/.settings.SafetyAssuranceSettingProvider}
+
+ContentProvider Authorities:
+  [com.sec.android.app.safetyassurance.settings]:
+    Provider{dbac9c0 com.sec.android.app.safetyassurance/.settings.SafetyAssuranceSettingProvider}
+      applicationInfo=ApplicationInfo{ce8b444 com.sec.android.app.safetyassurance}
+  [com.sec.android.app.safetyassurance]:
+    Provider{c9df250 com.sec.android.app.safetyassurance/.core.SafetyAssuranceFileProvider}
+      applicationInfo=ApplicationInfo{699a92d com.sec.android.app.safetyassurance}
+  [com.sec.android.app.safetyassurance.androidx-startup]:
+    Provider{cd2b25a com.sec.android.app.safetyassurance/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{6c6ee62 com.sec.android.app.safetyassurance}
+  [com.sec.android.app.safetyassurance.command]:
+    Provider{e56563e com.sec.android.app.safetyassurance/com.samsung.android.sdk.command.provider.CommandProvider}
+      applicationInfo=ApplicationInfo{1218bf3 com.sec.android.app.safetyassurance}
+
+Key Set Manager:
+  [com.sec.android.app.safetyassurance]
+      Signing KeySets: 1
+
+Packages:
+  Package [com.sec.android.app.safetyassurance] (6d2d090):
+    appId=10141
+    sharedUser=SharedUserSetting{fc06ee4 android.uid.sendhelpmessage/10141}
+    pkg=Package{f10df4d com.sec.android.app.safetyassurance}
+    codePath=/system/priv-app/SendHelpMessage
+    resourcePath=/system/priv-app/SendHelpMessage
+    legacyNativeLibraryDir=/system/priv-app/SendHelpMessage/lib
+    extractNativeLibs=false
+    primaryCpuAbi=null
+    secondaryCpuAbi=null
+    cpuAbiOverride=null
+    versionCode=1610001017 minSdk=34 targetSdk=36
+    minExtensionVersions=[]
+    versionName=16.1.00.17
+    hiddenApiEnforcementPolicy=0
+    usesNonSdkApi=false
+    splits=[base]
+    apkSigningVersion=3
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA LARGE_HEAP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_REQUEST_LEGACY_EXTERNAL_STORAGE DIRECT_BOOT_AWARE PRIVILEGED PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    pageSizeCompat=0
+    scannedAsStoppedSystemApp=false
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      androidx.window.extensions
+      androidx.window.sidecar
+    usesLibraryFiles:
+      /system_ext/framework/androidx.window.extensions.jar
+      /system_ext/framework/androidx.window.sidecar.jar
+    timeStamp=2022-01-01 05:30:00
+    lastUpdateTime=2025-06-06 22:16:26
+    installerPackageName=null
+    installerPackageUid=-1
+    initiatingPackageName=null
+    originatingPackageName=null
+    category=manifest: -1, override: -1, by user: -1
+    packageSource=0
+    appMetadataFilePath=null
+    appMetadataSource=0
+    signatures=PackageSignatures{c6ba02 version:3, signatures:[b378e95c], past signatures:[]}
+    installPermissionsFixed=false
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA LARGE_HEAP ]
+    privatePkgFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_REQUEST_LEGACY_EXTERNAL_STORAGE DIRECT_BOOT_AWARE PRIVILEGED PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    apexModuleName=null
+    componentsDeclared=27
+    declared permissions:
+      com.sec.android.app.safetyassurance.permission.PRIVATE: prot=signature|privileged
+      com.sec.android.app.safetyassurance.permission.PRIVATE_GRANTED: prot=signature|privileged
+      com.sec.android.app.safetyassurance.permission.READ_SOS_PREF: prot=normal
+      com.sec.android.app.safetyassurance.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: prot=signature
+    requested permissions:
+      android.permission.FOREGROUND_SERVICE_CAMERA
+      android.permission.WRITE_SETTINGS
+      android.permission.READ_SMS
+      android.permission.POST_NOTIFICATIONS
+      android.permission.LOCATION_BYPASS
+      android.permission.ACCESS_FINE_LOCATION
+      com.samsung.contacts.permission.EMERGENCY_SOS_MESSAGE
+      android.permission.MODIFY_AUDIO_SETTINGS
+      android.permission.SYSTEM_ALERT_WINDOW
+      android.permission.SEND_RESPOND_VIA_MESSAGE
+      android.permission.INTERNAL_SYSTEM_WINDOW
+      android.permission.CALL_PRIVILEGED
+      android.permission.CHANGE_NETWORK_STATE
+      android.permission.FOREGROUND_SERVICE
+      android.permission.RECEIVE_BOOT_COMPLETED
+      com.wssnps.permission.COM_WSSNPS
+      android.permission.DEVICE_POWER
+      android.permission.FOREGROUND_SERVICE_LOCATION
+      com.samsung.android.app.contacts.permission.SOS_MSG_PICKER
+      android.permission.GET_TASKS
+      android.permission.INTERNET
+      android.permission.GET_INTENT_SENDER_INTENT
+      com.sec.android.app.safetyassurance.permission.PRIVATE
+      android.permission.INTERACT_ACROSS_USERS_FULL
+      android.permission.WRITE_SECURE_SETTINGS
+      android.permission.ACCESS_COARSE_LOCATION
+      android.permission.READ_PHONE_STATE
+      com.samsung.contacts.permission.GROUP_DETAIL
+      android.permission.ACCESS_LOCATION_EXTRA_COMMANDS
+      android.permission.READ_PRIVILEGED_PHONE_STATE
+      android.permission.KOR_GO_FIRE_REPORT
+      android.permission.SEND_SMS
+      android.permission.WRITE_SMS
+      com.google.android.providers.settings.permission.WRITE_GSETTINGS
+      android.permission.CHANGE_WIFI_STATE
+      android.permission.MANAGE_USERS
+      android.permission.ACCESS_NETWORK_STATE
+      android.permission.DISABLE_KEYGUARD
+      android.permission.CAMERA
+      com.sec.spp.permission.TOKEN_45c544be9e486af18fe6e240d0da84086fe347540131335a14ee014cf52b8904d046bff80141ea53689f924cb2273ade55f3366f41c6b48f1dde8e211211f47fafbcad6dfec1a774d78f7153ec23dc397e326a987fb355da52208ab358d4decccfa2f76d10a4156862efa8308fd8ccdfb270b69c82f7e913381b5acf94a09476
+      android.permission.FOREGROUND_SERVICE_MICROPHONE
+      android.permission.PROCESS_OUTGOING_CALLS
+      android.permission.SCHEDULE_EXACT_ALARM
+      com.sec.android.app.safetyassurance.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+      android.permission.START_ACTIVITIES_FROM_BACKGROUND
+      provider.settingsearch.permission.WRITE
+      android.permission.VIBRATE
+      android.permission.ACCESS_WIFI_STATE
+      android.permission.FOREGROUND_SERVICE_TYPE_SHORT_SERVICE
+      android.permission.MODIFY_PHONE_STATE
+      android.permission.STATUS_BAR
+      android.permission.QUERY_ALL_PACKAGES
+      android.permission.RECORD_AUDIO
+      android.permission.SEND_SMS_NO_CONFIRMATION
+      android.permission.NETWORK_AIRPLANE_MODE
+      android.permission.WAKE_LOCK
+      android.permission.READ_CONTACTS
+      com.samsung.android.permisson.ACCESS_KEY_CUSTOMIZE_INFO
+      android.permission.ACCESS_BACKGROUND_LOCATION
+      com.samsung.android.app.tips.permission.USE_INTENT_SERVICE
+      android.permission.KOR_GO_POLICE_REPORT
+      com.samsung.helphub.permission.HELP
+    install permissions:
+      android.permission.FOREGROUND_SERVICE_CAMERA: granted=true
+      android.permission.WRITE_SETTINGS: granted=true
+      android.permission.LOCATION_BYPASS: granted=true
+      android.permission.MODIFY_AUDIO_SETTINGS: granted=true
+      android.permission.SYSTEM_ALERT_WINDOW: granted=true
+      android.permission.SEND_RESPOND_VIA_MESSAGE: granted=true
+      android.permission.INTERNAL_SYSTEM_WINDOW: granted=true
+      android.permission.CALL_PRIVILEGED: granted=true
+      android.permission.CHANGE_NETWORK_STATE: granted=true
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      com.wssnps.permission.COM_WSSNPS: granted=true
+      android.permission.DEVICE_POWER: granted=true
+      android.permission.FOREGROUND_SERVICE_LOCATION: granted=true
+      com.samsung.android.app.contacts.permission.SOS_MSG_PICKER: granted=true
+      android.permission.GET_TASKS: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.GET_INTENT_SENDER_INTENT: granted=true
+      com.sec.android.app.safetyassurance.permission.PRIVATE: granted=true
+      android.permission.INTERACT_ACROSS_USERS_FULL: granted=true
+      android.permission.WRITE_SECURE_SETTINGS: granted=true
+      com.samsung.contacts.permission.GROUP_DETAIL: granted=true
+      android.permission.ACCESS_LOCATION_EXTRA_COMMANDS: granted=true
+      android.permission.READ_PRIVILEGED_PHONE_STATE: granted=true
+      android.permission.WRITE_SMS: granted=true
+      com.google.android.providers.settings.permission.WRITE_GSETTINGS: granted=true
+      android.permission.CHANGE_WIFI_STATE: granted=true
+      android.permission.MANAGE_USERS: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.DISABLE_KEYGUARD: granted=true
+      android.permission.FOREGROUND_SERVICE_MICROPHONE: granted=true
+      android.permission.SCHEDULE_EXACT_ALARM: granted=true
+      com.sec.android.app.safetyassurance.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.START_ACTIVITIES_FROM_BACKGROUND: granted=true
+      android.permission.VIBRATE: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+      android.permission.MODIFY_PHONE_STATE: granted=true
+      android.permission.STATUS_BAR: granted=true
+      android.permission.QUERY_ALL_PACKAGES: granted=true
+      android.permission.SEND_SMS_NO_CONFIRMATION: granted=true
+      android.permission.NETWORK_AIRPLANE_MODE: granted=true
+      android.permission.WAKE_LOCK: granted=true
+      com.samsung.android.permisson.ACCESS_KEY_CUSTOMIZE_INFO: granted=true
+    User 0: ceDataInode=4919 deDataInode=1740 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+      installReason=0
+      dataDir=/data/user/0/com.sec.android.app.safetyassurance
+      firstInstallTime=2025-06-06 22:16:26
+      uninstallReason=0
+      overlay paths:
+        /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk
+      legacy overlay paths:
+        /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk
+      disabledComponents:
+        com.sec.android.app.safetyassurance.emergencyreporthelper.EmergencyReportFireReceiver
+        com.sec.android.app.safetyassurance.emergencyreporthelper.EmergencyReportStartMonitorReceiver
+        com.sec.android.app.safetyassurance.emergencyreporthelper.EmergencyReportPoliceReceiver
+    User 10: ceDataInode=0 deDataInode=0 installed=false hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+      installReason=0
+      dataDir=null
+      firstInstallTime=1970-01-01 05:30:00
+      uninstallReason=0
+    User 150: ceDataInode=0 deDataInode=0 installed=false hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+      installReason=0
+      dataDir=null
+      firstInstallTime=1970-01-01 05:30:00
+      uninstallReason=0
+
+Queries:
+  system apps queryable: false
+  queries via forceQueryable:
+  forceQueryable:
+    com.sec.android.app.safetyassurance
+  queries via package name:
+  queries via component:
+  queryable via interaction:
+    User 0:
+      [com.samsung.android.motionphoto.app,com.samsung.android.fmm,com.sec.android.app.parser,com.samsung.android.mdecservice,com.samsung.android.ese,com.sec.android.app.SecSetupWizard,com.samsung.android.da.daagent,com.samsung.android.provider.filterprovider,com.samsung.android.providers.factory,com.samsung.sec.android.teegris.tui_service,com.samsung.android.globalpostprocmgr,com.samsung.android.svcagent,com.sec.android.CcInfo,com.samsung.android.knox.attestation,com.samsung.android.brightnessbackupservice,com.samsung.euicc,com.samsung.slsi.telephony.silentlogging,com.samsung.android.app.omcagent,com.android.localtransport,com.samsung.android.vtcamerasettings,com.samsung.android.wifi.intelligence,com.samsung.android.smartswitchassistant,com.sec.bcservice,com.sec.android.sdhms,com.android.location.fused,com.samsung.android.dqagent,com.sec.nrsaentitlement,com.samsung.android.camerasdkservice,com.sec.factory.camera,com.sec.android.diagmonagent,com.samsung.android.emergency,com.samsung.android.sead,com.samsung.android.app.esimkeystring,com.sec.android.app.desktoplauncher,com.android.inputdevices,com.samsung.android.forest,com.samsung.android.knox.zt.framework,com.sec.cpagent,com.android.dynsystem,com.sec.facatfunction,com.samsung.aasaservice,com.sem.factoryapp,com.sec.usbsettings,com.sec.android.app.hwmoduletest,com.skms.android.agent,com.sec.automation,com.samsung.android.aircommandmanager,com.samsung.android.smartface,com.sec.imsservice,com.android.server.telecom,com.samsung.android.wifi.ai,com.android.providers.settings,com.sec.epdg,com.samsung.android.themecenter,com.samsung.android.knox.pushmanager,com.sec.android.emergencylauncher,com.sec.android.app.factorykeystring,com.sec.android.app.RilPhoneNumberService,com.samsung.android.lool,com.android.keychain,com.samsung.android.knox.mpos,com.samsung.android.biometrics.app.setting,com.sec.tasmanager,com.samsung.android.hdmapp,com.android.settings,com.samsung.android.qmdservice,com.samsung.sait.sohservice,com.samsung.gpuwatchapp,com.sec.android.app.servicemodeapp,android,com.samsung.accessibility,com.sec.imslogger,com.samsung.android.app.dressroom,com.samsung.SMT,com.sec.android.app.personalization,com.sec.android.soagent,com.wssyncmldm,com.samsung.android.simagent,com.sec.android.app.wlantest,com.sec.modem.settings,com.samsung.android.stickercenter,com.sec.android.smartfpsadjuster,com.samsung.android.bbc.bbcagent,com.sec.mhs.smarttethering,com.sec.sve,com.samsung.android.photoremasterservice,com.samsung.android.vexfwk.service,com.samsung.android.cameraxservice,com.samsung.android.bixby.wakeup,com.samsung.oda.service,com.sec.app.RilErrorNotifier,com.sec.android.app.quicktool,com.sec.android.iaft]:
+        com.sec.android.app.safetyassurance
+      [com.android.providers.contactkeys,com.android.providers.userdictionary,com.android.providers.blockednumber,com.android.calllogbackup,com.samsung.android.providers.contacts]:
+        com.sec.android.app.safetyassurance
+      com.sec.android.app.safetyassurance:
+        [com.samsung.android.motionphoto.app,com.samsung.android.fmm,com.sec.android.app.parser,com.samsung.android.mdecservice,com.samsung.android.ese,com.sec.android.app.SecSetupWizard,com.samsung.android.da.daagent,com.samsung.android.provider.filterprovider,com.samsung.android.providers.factory,com.samsung.sec.android.teegris.tui_service,com.samsung.android.globalpostprocmgr,com.samsung.android.svcagent,com.sec.android.CcInfo,com.samsung.android.knox.attestation,com.samsung.android.brightnessbackupservice,com.samsung.euicc,com.samsung.slsi.telephony.silentlogging,com.samsung.android.app.omcagent,com.android.localtransport,com.samsung.android.vtcamerasettings,com.samsung.android.wifi.intelligence,com.samsung.android.smartswitchassistant,com.sec.bcservice,com.sec.android.sdhms,com.android.location.fused,com.samsung.android.dqagent,com.sec.nrsaentitlement,com.samsung.android.camerasdkservice,com.sec.factory.camera,com.sec.android.diagmonagent,com.samsung.android.emergency,com.samsung.android.sead,com.samsung.android.app.esimkeystring,com.sec.android.app.desktoplauncher,com.android.inputdevices,com.samsung.android.forest,com.samsung.android.knox.zt.framework,com.sec.cpagent,com.android.dynsystem,com.sec.facatfunction,com.samsung.aasaservice,com.sem.factoryapp,com.sec.usbsettings,com.sec.android.app.hwmoduletest,com.skms.android.agent,com.sec.automation,com.samsung.android.aircommandmanager,com.samsung.android.smartface,com.sec.imsservice,com.android.server.telecom,com.samsung.android.wifi.ai,com.android.providers.settings,com.sec.epdg,com.samsung.android.themecenter,com.samsung.android.knox.pushmanager,com.sec.android.emergencylauncher,com.sec.android.app.factorykeystring,com.sec.android.app.RilPhoneNumberService,com.samsung.android.lool,com.android.keychain,com.samsung.android.knox.mpos,com.samsung.android.biometrics.app.setting,com.sec.tasmanager,com.samsung.android.hdmapp,com.android.settings,com.samsung.android.qmdservice,com.samsung.sait.sohservice,com.samsung.gpuwatchapp,com.sec.android.app.servicemodeapp,android,com.samsung.accessibility,com.sec.imslogger,com.samsung.android.app.dressroom,com.samsung.SMT,com.sec.android.app.personalization,com.sec.android.soagent,com.wssyncmldm,com.samsung.android.simagent,com.sec.android.app.wlantest,com.sec.modem.settings,com.samsung.android.stickercenter,com.sec.android.smartfpsadjuster,com.samsung.android.bbc.bbcagent,com.sec.mhs.smarttethering,com.sec.sve,com.samsung.android.photoremasterservice,com.samsung.android.vexfwk.service,com.samsung.android.cameraxservice,com.samsung.android.bixby.wakeup,com.samsung.oda.service,com.sec.app.RilErrorNotifier,com.sec.android.app.quicktool,com.sec.android.iaft]
+      com.samsung.android.honeyboard:
+        com.sec.android.app.safetyassurance
+      [com.google.android.gms,com.google.android.gsf]:
+        com.sec.android.app.safetyassurance
+      com.google.android.permissioncontroller:
+        com.sec.android.app.safetyassurance
+    User 10:
+    User 150:
+  queryable via uses-library:
+
+Shared users:
+  SharedUser [android.uid.sendhelpmessage] (fc06ee4):
+    appId=10141
+    Packages
+      PackageSetting{6d2d090 com.sec.android.app.safetyassurance/10141}
+    install permissions:
+      android.permission.FOREGROUND_SERVICE_CAMERA: granted=true
+      android.permission.WRITE_SETTINGS: granted=true
+      android.permission.LOCATION_BYPASS: granted=true
+      android.permission.MODIFY_AUDIO_SETTINGS: granted=true
+      android.permission.SYSTEM_ALERT_WINDOW: granted=true
+      android.permission.SEND_RESPOND_VIA_MESSAGE: granted=true
+      android.permission.INTERNAL_SYSTEM_WINDOW: granted=true
+      android.permission.CALL_PRIVILEGED: granted=true
+      android.permission.CHANGE_NETWORK_STATE: granted=true
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      com.wssnps.permission.COM_WSSNPS: granted=true
+      android.permission.DEVICE_POWER: granted=true
+      android.permission.FOREGROUND_SERVICE_LOCATION: granted=true
+      com.samsung.android.app.contacts.permission.SOS_MSG_PICKER: granted=true
+      android.permission.GET_TASKS: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.GET_INTENT_SENDER_INTENT: granted=true
+      com.sec.android.app.safetyassurance.permission.PRIVATE: granted=true
+      android.permission.INTERACT_ACROSS_USERS_FULL: granted=true
+      android.permission.WRITE_SECURE_SETTINGS: granted=true
+      com.samsung.contacts.permission.GROUP_DETAIL: granted=true
+      android.permission.ACCESS_LOCATION_EXTRA_COMMANDS: granted=true
+      android.permission.READ_PRIVILEGED_PHONE_STATE: granted=true
+      android.permission.WRITE_SMS: granted=true
+      com.google.android.providers.settings.permission.WRITE_GSETTINGS: granted=true
+      android.permission.CHANGE_WIFI_STATE: granted=true
+      android.permission.MANAGE_USERS: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.DISABLE_KEYGUARD: granted=true
+      android.permission.FOREGROUND_SERVICE_MICROPHONE: granted=true
+      android.permission.SCHEDULE_EXACT_ALARM: granted=true
+      com.sec.android.app.safetyassurance.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.START_ACTIVITIES_FROM_BACKGROUND: granted=true
+      android.permission.VIBRATE: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+      android.permission.MODIFY_PHONE_STATE: granted=true
+      android.permission.STATUS_BAR: granted=true
+      android.permission.QUERY_ALL_PACKAGES: granted=true
+      android.permission.SEND_SMS_NO_CONFIRMATION: granted=true
+      android.permission.NETWORK_AIRPLANE_MODE: granted=true
+      android.permission.WAKE_LOCK: granted=true
+      com.samsung.android.permisson.ACCESS_KEY_CUSTOMIZE_INFO: granted=true
+    User 0: 
+      gids=[3003]
+      runtime permissions:
+        android.permission.READ_SMS: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|RESTRICTION_UPGRADE_EXEMPT]
+        android.permission.POST_NOTIFICATIONS: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT]
+        android.permission.ACCESS_FINE_LOCATION: granted=true, flags=[ GRANTED_BY_DEFAULT]
+        android.permission.ACCESS_COARSE_LOCATION: granted=true, flags=[ GRANTED_BY_DEFAULT]
+        android.permission.READ_PHONE_STATE: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED]
+        android.permission.SEND_SMS: granted=true, flags=[ GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT|RESTRICTION_UPGRADE_EXEMPT]
+        android.permission.CAMERA: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED]
+        android.permission.PROCESS_OUTGOING_CALLS: granted=true, flags=[ GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT|RESTRICTION_UPGRADE_EXEMPT]
+        android.permission.RECORD_AUDIO: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED]
+        android.permission.READ_CONTACTS: granted=true, flags=[ GRANTED_BY_DEFAULT]
+        android.permission.ACCESS_BACKGROUND_LOCATION: granted=true, flags=[ GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT|RESTRICTION_UPGRADE_EXEMPT]
+    User 10: 
+      gids=[3003]
+      runtime permissions:
+        android.permission.READ_SMS: granted=false, flags=[ RESTRICTION_UPGRADE_EXEMPT]
+        android.permission.POST_NOTIFICATIONS: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT]
+        android.permission.ACCESS_FINE_LOCATION: granted=true, flags=[ GRANTED_BY_DEFAULT]
+        android.permission.ACCESS_COARSE_LOCATION: granted=true, flags=[ GRANTED_BY_DEFAULT]
+        android.permission.SEND_SMS: granted=true, flags=[ GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT|RESTRICTION_UPGRADE_EXEMPT]
+        android.permission.PROCESS_OUTGOING_CALLS: granted=true, flags=[ GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT|RESTRICTION_UPGRADE_EXEMPT]
+        android.permission.READ_CONTACTS: granted=true, flags=[ GRANTED_BY_DEFAULT]
+        android.permission.ACCESS_BACKGROUND_LOCATION: granted=true, flags=[ GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT|RESTRICTION_UPGRADE_EXEMPT]
+    User 150: 
+      gids=[3003]
+      runtime permissions:
+        android.permission.READ_SMS: granted=false, flags=[ RESTRICTION_UPGRADE_EXEMPT]
+        android.permission.POST_NOTIFICATIONS: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT]
+        android.permission.ACCESS_FINE_LOCATION: granted=true, flags=[ GRANTED_BY_DEFAULT]
+        android.permission.ACCESS_COARSE_LOCATION: granted=true, flags=[ GRANTED_BY_DEFAULT]
+        android.permission.SEND_SMS: granted=true, flags=[ GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT|RESTRICTION_UPGRADE_EXEMPT]
+        android.permission.PROCESS_OUTGOING_CALLS: granted=true, flags=[ GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT|RESTRICTION_UPGRADE_EXEMPT]
+        android.permission.READ_CONTACTS: granted=true, flags=[ GRANTED_BY_DEFAULT]
+        android.permission.ACCESS_BACKGROUND_LOCATION: granted=true, flags=[ GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT|RESTRICTION_UPGRADE_EXEMPT]
+
+Dexopt state:
+  [com.sec.android.app.safetyassurance]
+    path: /system/priv-app/SendHelpMessage/SendHelpMessage.apk
+      arm64: [status=verify] [reason=vdex] [primary-abi]
+        [location is /data/dalvik-cache/arm64/system@priv-app@SendHelpMessage@SendHelpMessage.apk@classes.vdex]
+
+SPEG state:
+  Event #0: 27-10-2025 09:50:47.228 Success org.chromium.webapk.ae1869824f9fa76b3_v2 took 2336 ms
+
+Profile utilization state:
+  Current state:
+    Version: 2.1.1
+    Start reason: boot-no-update
+    Start time: not started
+    Finish time: not finished
+    PU_StatusWatcher:
+      Initial thermal status: 0
+      Thermal status: 0
+      Screen off: false
+      Low battery: true
+    PU_DexoptTrigger:
+      Dexopt concurrency: 4
+      Dexopting: false
+    PU_Storage:
+      Stored apps:
+        naukriApp.appModules.login 28
+        com.whatsapp 30
+        com.instagram.android 41
+        com.brave.browser 55
+        com.samsung.android.dialer 79
+        com.samsung.android.messaging 92
+        com.linkedin.android 96
+        com.sec.android.app.camera 97
+        com.traya.prod 109
+        com.android.chrome 122
+        com.openai.chatgpt 122
+        indwin.c3.shareapp 123
+        com.phonepe.app 124
+        com.google.android.gm 132
+        com.samsung.knox.securefolder 138
+        com.myairtelapp 146
+        com.spaid 152
+        in.indwealth 160
+        com.android.settings 162
+        com.samsung.android.calendar 164
+        com.x8bit.bitwarden 172
+        com.samsung.android.sidegesturepad 175
+        com.samsung.android.app.notes 183
+        com.sec.android.easyMover 183
+        com.rapido.passenger 184
+        com.android.vending 191
+        com.samsung.android.game.gamehome 196
+        com.google.android.googlequicksearchbox 198
+        com.google.android.apps.photos 199
+        com.okta.android.auth 199
+        com.samsung.android.app.contacts 203
+        com.samsung.android.app.goodcatch 205
+        com.samsung.android.bixby.agent 205
+        com.application.zomato 208
+        com.samsung.android.app.reminder 210
+        com.jio.myjio 217
+        ch.protonvpn.android 230
+        com.samsung.android.displayassistant 236
+        ch.protonmail.android 240
+        com.azure.authenticator 242
+        com.google.android.apps.bard 242
+        com.google.android.apps.tachyon 243
+        com.samsung.android.app.routineplus 243
+        ai.perplexity.app.android 244
+        com.anthropic.claude 244
+        com.act.mobile.apps 257
+        com.samsung.android.app.find 282
+        de.tutao.tutanota 282
+        me.proton.android.calendar 282
+    Stored PU state:
+      Service:
+        Version: 2.1.1
+        Start reason: boot-after-ota
+        Start time: Mon May 04 16:09:52 GMT+05:30 2026 ts=1777891192070
+        Finish time: Mon May 04 17:42:25 GMT+05:30 2026 ts=1777896745429
+        Took time 5553sec
+      Watcher:
+        Initial thermal status: 3
+        Thermal status: 0
+        Screen off: true
+        Low battery: false
+      Trigger:
+        Dexopt concurrency: 4
+        Dexopting: false
+        Hot apps list:
+          naukriApp.appModules.login, w=28, s=OPTIMIZED, optTimeMs=1777896075856, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=5004, filter=speed-profile]
+          com.whatsapp, w=30, s=OPTIMIZED, optTimeMs=1777896094511, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=23655, filter=speed-profile]
+          com.instagram.android, w=41, s=OPTIMIZED, optTimeMs=1777896100854, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=29927, filter=speed-profile]
+          com.brave.browser, w=55, s=OPTIMIZED, optTimeMs=1777896072694, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=373, filter=speed-profile], [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=1201, filter=speed-profile], [primaryDex=true, reason=vdex-dm, dex2oatTimeMs=0, filter=verify]
+          com.samsung.android.dialer, w=79, s=OPTIMIZED, optTimeMs=1777896072778, cancelCount=0, dexopt=SKIPPED, [primaryDex=true, reason=boot-after-ota, dex2oatTimeMs=0, filter=speed-profile]
+          com.samsung.android.messaging, w=92, s=OPTIMIZED, optTimeMs=1777896072846, cancelCount=0, dexopt=SKIPPED, [primaryDex=true, reason=boot-after-ota, dex2oatTimeMs=0, filter=speed-profile]
+          com.linkedin.android, w=96, s=OPTIMIZED, optTimeMs=1777896099406, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=26111, filter=speed-profile], [primaryDex=true, reason=vdex-dm, dex2oatTimeMs=0, filter=verify]
+          com.sec.android.app.camera, w=97, s=OPTIMIZED, optTimeMs=1777896076077, cancelCount=0, dexopt=SKIPPED, [primaryDex=true, reason=boot-after-ota, dex2oatTimeMs=0, filter=speed-profile]
+          com.traya.prod, w=109, s=OPTIMIZED, optTimeMs=1777896088876, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=12571, filter=speed-profile]
+          com.android.chrome, w=122, s=OPTIMIZED, optTimeMs=1777896555031, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=439, filter=speed-profile], [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=753, filter=speed-profile], [primaryDex=true, reason=vdex-dm, dex2oatTimeMs=0, filter=verify], [primaryDex=true, reason=vdex-dm, dex2oatTimeMs=0, filter=verify], [primaryDex=true, reason=vdex-dm, dex2oatTimeMs=0, filter=verify], [primaryDex=true, reason=vdex-dm, dex2oatTimeMs=0, filter=verify]
+          com.openai.chatgpt, w=122, s=OPTIMIZED, optTimeMs=1777896557485, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=3969, filter=speed-profile]
+          indwin.c3.shareapp, w=123, s=OPTIMIZED, optTimeMs=1777896600477, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=6705, filter=speed-profile], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify]
+          com.phonepe.app, w=124, s=OPTIMIZED, optTimeMs=1777896690053, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=13487, filter=speed-profile], [primaryDex=true, reason=vdex-dm, dex2oatTimeMs=0, filter=verify], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify]
+          com.google.android.gm, w=132, s=OPTIMIZED, optTimeMs=1777896686405, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=10583, filter=speed-profile]
+          com.samsung.knox.securefolder, w=138, s=OPTIMIZED, optTimeMs=1777896599819, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=2021, filter=speed-profile]
+          com.myairtelapp, w=146, s=OPTIMIZED, optTimeMs=1777896623881, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=4041, filter=speed-profile], [primaryDex=true, reason=vdex-dm, dex2oatTimeMs=0, filter=verify], [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=213, filter=speed-profile]
+          com.spaid, w=152, s=OPTIMIZED, optTimeMs=1777896622229, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=2133, filter=speed-profile]
+          in.indwealth, w=160, s=OPTIMIZED, optTimeMs=1777896743703, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=6664, filter=speed-profile]
+          com.android.settings, w=162, s=OPTIMIZED, optTimeMs=1777896623963, cancelCount=0, dexopt=SKIPPED, [primaryDex=true, reason=vdex, dex2oatTimeMs=0, filter=verify]
+          com.samsung.android.calendar, w=164, s=OPTIMIZED, optTimeMs=1777896689966, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=2770, filter=speed-profile]
+          com.x8bit.bitwarden, w=172, s=OPTIMIZED, optTimeMs=1777896725538, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=2019, filter=speed-profile]
+          com.samsung.android.sidegesturepad, w=175, s=OPTIMIZED, optTimeMs=1777896725607, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=772, filter=speed-profile]
+          com.samsung.android.app.notes, w=183, s=OPTIMIZED, optTimeMs=1777896745427, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=3579, filter=speed-profile]
+    Stored SCPM state:
+      packages-9a07:
+        [                                            ]
+      disable-2bb4:
+        [                                            ]
+
+Compiler stats:
+  [com.sec.android.app.safetyassurance]
+    (No recorded stats)
+
+HeimdAllFS state:
+  [ Summary ]
+    # of packages: 1 / # of packages in DATA: 0 (0)
+    Compressed apks info - sum of orig size: 0 / sum of compr size : 0
